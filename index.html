@@ -1,0 +1,105 @@
+<div class="app">
+  <header>
+    <div class="brand">ENGLISH <span>MILLIONAIRE</span></div>
+    <button class="small-btn" onclick="showHome()">HOME</button>
+  </header>
+
+  <main>
+    <section id="home" class="screen active">
+      <div class="hero">
+        <div class="coin">£</div>
+        <p class="eyebrow">THE ULTIMATE ENGLISH QUIZ</p>
+        <h1>ENGLISH<br><span>MILLIONAIRE</span></h1>
+        <p class="subtitle">Test your English. Challenge your mind.</p>
+        <button class="main-btn" onclick="showLevels()">START GAME</button>
+        <button class="text-btn" onclick="showGuide()">HOW TO PLAY</button>
+      </div>
+    </section>
+
+    <section id="levels" class="screen">
+      <p class="eyebrow">CHOOSE YOUR CHALLENGE</p>
+      <h2>Select Difficulty</h2>
+      <div class="level-list">
+        <button class="level-card easy" onclick="startGame('easy')">
+          <span>01</span><strong>EASY</strong><small>Basic English</small>
+        </button>
+        <button class="level-card medium" onclick="startGame('medium')">
+          <span>02</span><strong>MEDIUM</strong><small>Intermediate English</small>
+        </button>
+        <button class="level-card hard" onclick="startGame('hard')">
+          <span>03</span><strong>HARD</strong><small>Advanced English</small>
+        </button>
+      </div>
+      <button class="text-btn" onclick="showHome()">BACK</button>
+    </section>
+
+    <section id="guide" class="screen">
+      <p class="eyebrow">GAME GUIDE</p>
+      <h2>How to Play</h2>
+      <div class="guide-box">
+        <p>• Setiap permainan terdiri dari 20 soal.</p>
+        <p>• Pilih satu jawaban dari empat pilihan.</p>
+        <p>• Setiap soal memiliki batas waktu 30 detik.</p>
+        <p>• Gunakan bantuan 50:50, Audience, dan Skip.</p>
+        <p>• Hasil benar dan salah baru ditampilkan di akhir.</p>
+        <p>• Baca pembahasan untuk belajar dari jawabanmu.</p>
+      </div>
+      <button class="main-btn" onclick="showLevels()">UNDERSTOOD</button>
+    </section>
+
+    <section id="game" class="screen">
+      <div class="game-top">
+        <div>
+          <p class="eyebrow" id="level-label">EASY MODE</p>
+          <h2 id="question-number">QUESTION 01/20</h2>
+        </div>
+        <div class="timer" id="timer">30</div>
+      </div>
+
+      <div class="progress-track">
+        <div id="progress" class="progress"></div>
+      </div>
+
+      <div class="lifelines">
+        <button onclick="useFifty()" id="fifty">50:50</button>
+        <button onclick="useAudience()" id="audience">AUDIENCE</button>
+        <button onclick="useSkip()" id="skip">SKIP</button>
+      </div>
+
+      <div class="question-box">
+        <p class="eyebrow">YOUR QUESTION</p>
+        <h2 id="question-text">Question appears here</h2>
+      </div>
+
+      <div id="answers" class="answers"></div>
+      <p id="audience-result" class="audience-result"></p>
+      <button class="quit-btn" onclick="quitGame()">QUIT GAME</button>
+    </section>
+
+    <section id="result" class="screen">
+      <p class="eyebrow">GAME COMPLETED</p>
+      <h1 class="result-title">YOUR <span>RESULT</span></h1>
+      <div class="result-circle">
+        <strong id="final-score">0%</strong>
+        <small>YOUR SCORE</small>
+      </div>
+      <h2 id="result-message">Well Done!</h2>
+      <div class="score-details">
+        <div><strong id="correct-count">0</strong><small>Correct</small></div>
+        <div><strong id="wrong-count">0</strong><small>Incorrect</small></div>
+        <div><strong id="total-count">20</strong><small>Total</small></div>
+      </div>
+
+      <div class="review-heading">
+        <h2>ANSWER REVIEW</h2>
+        <p>Check your answers and read the explanations.</p>
+      </div>
+      <div id="review" class="review"></div>
+
+      <button class="main-btn" onclick="showLevels()">PLAY AGAIN</button>
+      <button class="text-btn" onclick="showHome()">BACK TO HOME</button>
+    </section>
+  </main>
+
+  <footer>ENGLISH MILLIONAIRE <span>•</span> LEARN & PLAY</footer>
+</div>
